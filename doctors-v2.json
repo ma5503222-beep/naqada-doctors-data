@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": 16,
+  "revision": 17,
   "updated": "2026-11-29",
   "show_empty_specialties": true,
   "theme": {
@@ -672,7 +672,7 @@
       "name": "د. زين العابدين موافي",
       "specialty": "الأطفال",
       "clinic": "",
-      "address": "نقادة امام المستشفى المركزي",
+      "address": "نقادة طوخ",
       "notes": "",
       "shifts": [],
       "phones": [
