@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": 19,
+  "revision": 20,
   "updated": "2026-12-24",
   "show_empty_specialties": true,
   "theme": {
@@ -1110,7 +1110,7 @@
     },
     {
       "id": "r65",
-      "name": "د. روافيئي ملاك مرعي",
+      "name": "د. روفائيل ملاك مرعي",
       "specialty": "جراحة العظام",
       "clinic": "",
       "address": "نقادة الشارع الكبير-شارع استوديو الباشا",
