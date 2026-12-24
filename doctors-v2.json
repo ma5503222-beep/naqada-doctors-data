@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": 17,
-  "updated": "2026-11-29",
+  "revision": 18,
+  "updated": "2026-12-24",
   "show_empty_specialties": true,
   "theme": {
     "bg": "#EAF4F3",
@@ -1148,7 +1148,7 @@
     },
     {
       "id": "r67",
-      "name": "د. نعمات ضيفي شبيب",
+      "name": "د. نعمت ضيفي شبيب",
       "specialty": "الأطفال",
       "clinic": "",
       "address": "نقادة أمام المستشفى المركزي",
