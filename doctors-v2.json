@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": 18,
+  "revision": 19,
   "updated": "2026-12-24",
   "show_empty_specialties": true,
   "theme": {
@@ -323,7 +323,7 @@
       "specialty": "الجراحة العامة",
       "clinic": "",
       "address": "نقادة بجوار قاعة الفيروز امام صيدلية د/هبة",
-      "notes": "",
+      "notes": "حالياً في الكويت",
       "shifts": [],
       "phones": [
         {
